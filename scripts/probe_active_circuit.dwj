@@ -1,0 +1,9 @@
+// Read-only native EMTPWorks JavaScript probe. Run in the EMTP scripting host,
+// with a copied design open. Not a Node.js script. No model changes.
+var circuit = currentCircuit();
+if (circuit == null) {
+    alert('EMTP probe: no active circuit.');
+    halt();
+} else {
+    alert('EMTP probe: active circuit object = ' + circuit);
+}
